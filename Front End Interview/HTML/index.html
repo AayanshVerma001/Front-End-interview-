@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Interview Questions & Answers (100 Q&A)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      padding: 20px;
+      color: #333;
+    }
+    h1, h2, h3 {
+      color: #1e3a8a;
+    }
+    code {
+      background-color: #eef2ff;
+      padding: 2px 4px;
+      border-radius: 4px;
+      display: block;
+      margin: 5px 0 15px 0;
+    }
+    .question {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+    .answer {
+      margin-left: 10px;
+    }
+    .note {
+      background-color: #fff3cd;
+      border-left: 5px solid #ffeeba;
+      padding: 5px 10px;
+      margin: 5px 0 15px 0;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #ddd;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>HTML Interview Questions & Answers (100 Q&A)</h1>
+  <p><strong>Created by:</strong> Er.AayanshVerma001</p>
+  <p><strong>Date:</strong> 16-Sep-2025</p>
+  <hr>
+
+  <!-- Section 1: HTML Basics -->
+  <h2>Section 1: HTML Basics (Q1–Q15)</h2>
+
+  <div class="question">Q1: What is HTML?</div>
+  <div class="answer">HTML (HyperText Markup Language) is the standard language for creating web pages and web applications. It structures content using elements and tags.</div>
+
+  <div class="question">Q2: What are HTML tags?</div>
+  <div class="answer">HTML tags are predefined keywords enclosed in angle brackets that instruct browsers how to display content.</div>
+  <code>&lt;p&gt;This is a paragraph.&lt;/p&gt;</code>
+
+  <div class="question">Q3: Difference between HTML and HTML5?</div>
+  <div class="answer">
+    HTML5 is the latest version of HTML.<br>
+    Features: Semantic tags (&lt;header&gt;, &lt;footer&gt;, &lt;article&gt;), Multimedia support (&lt;audio&gt;, &lt;video&gt;), New form input types, and APIs.
+  </div>
+
+  <div class="question">Q4: What is DOCTYPE in HTML?</div>
+  <div class="answer">DOCTYPE declares the HTML version used. For HTML5:</div>
+  <code>&lt;!DOCTYPE html&gt;</code>
+
+  <div class="question">Q5: Difference between block-level and inline elements?</div>
+  <div class="answer">
+    <strong>Block-level:</strong> Starts on a new line, occupies full width (&lt;div&gt;, &lt;p&gt;).<br>
+    <strong>Inline:</strong> Does not start on a new line, only takes necessary space (&lt;span&gt;, &lt;a&gt;).
+  </div>
+
+  <div class="question">Q6: What are empty (void) elements?</div>
+  <div class="answer">Elements that do not have closing tags. Examples: &lt;img&gt;, &lt;br&gt;, &lt;hr&gt;.</div>
+
+  <div class="question">Q7: What is the difference between <code>&lt;b&gt;</code> and <code>&lt;strong&gt;</code>?</div>
+  <div class="answer"><code>&lt;b&gt;</code> is for bold text (visual), <code>&lt;strong&gt;</code> is semantic (importance).</div>
+
+  <div class="question">Q8: Difference between <code>&lt;i&gt;</code> and <code>&lt;em&gt;</code>?</div>
+  <div class="answer"><code>&lt;i&gt;</code> is italic (style), <code>&lt;em&gt;</code> is emphasis (semantic).</div>
+
+  <div class="question">Q9: What is the difference between HTML and XHTML?</div>
+  <div class="answer">
+    XHTML is stricter, case-sensitive, and must be well-formed XML.<br>
+    HTML is more lenient and forgiving.
+  </div>
+
+  <div class="question">Q10: What are comments in HTML?</div>
+  <div class="answer">Comments are ignored by the browser, used for notes.</div>
+  <code>&lt;!-- This is a comment --&gt;</code>
+
+  <div class="question">Q11: What is an HTML element?</div>
+  <div class="answer">An element consists of a start tag, content, and end tag.</div>
+  <code>&lt;a href="https://example.com"&gt;Visit Example&lt;/a&gt;</code>
+
+  <div class="question">Q12: Difference between inline CSS and internal CSS?</div>
+  <div class="answer">
+    Inline CSS: within element using style attribute.<br>
+    Internal CSS: inside &lt;style&gt; tag in head.
+  </div>
+
+  <div class="question">Q13: What are the types of lists in HTML?</div>
+  <div class="answer">Ordered (&lt;ol&gt;), Unordered (&lt;ul&gt;), Description (&lt;dl&gt;).</div>
+
+  <div class="question">Q14: Difference between ID and class?</div>
+  <div class="answer">
+    ID: unique per page, #id selector.<br>
+    Class: can be used multiple times, .class selector.
+  </div>
+
+  <div class="question">Q15: What are meta tags?</div>
+  <div class="answer">Provide metadata like charset, viewport, description.</div>
+  <code>&lt;meta charset="UTF-8"&gt;</code>
+
+  <hr>
+
+  <!-- Section 2: Elements & Attributes -->
+  <h2>Section 2: Elements & Attributes (Q16–Q30)</h2>
+
+  <div class="question">Q16: What are global attributes?</div>
+  <div class="answer">Attributes that can be used on almost any element: id, class, style, title, data-*.</div>
+
+  <div class="question">Q17: Difference between <code>&lt;div&gt;</code> and <code>&lt;span&gt;</code>?</div>
+  <div class="answer"><code>&lt;div&gt;</code> is block-level, <code>&lt;span&gt;</code> is inline.</div>
+
+  <div class="question">Q18: What is the <code>title</code> attribute?</div>
+  <div class="answer">Shows tooltip text when hovered.</div>
+
+  <div class="question">Q19: What is the <code>lang</code> attribute?</div>
+  <div class="answer">Specifies the language of content, e.g., <code>&lt;html lang="en"&gt;</code>.</div>
+
+  <div class="question">Q20: What is the <code>alt</code> attribute?</div>
+  <div class="answer">Provides alternative text for images.</div>
+  <code>&lt;img src="img.jpg" alt="Description"&gt;</code>
+
+  <div class="question">Q21: What is the <code>href</code> attribute?</div>
+  <div class="answer">Specifies the URL for links.</div>
+  <code>&lt;a href="https://example.com"&gt;Link&lt;/a&gt;</code>
+
+  <div class="question">Q22: What is the <code>target</code> attribute?</div>
+  <div class="answer">Specifies where to open the linked document: _blank, _self, _parent, _top.</div>
+
+  <div class="question">Q23: Difference between relative and absolute URLs?</div>
+  <div class="answer">
+    Relative: based on current page.<br>
+    Absolute: full URL including protocol.
+  </div>
+
+  <div class="question">Q24: What is the <code>data-*</code> attribute?</div>
+  <div class="answer">Stores custom data for elements.</div>
+
+  <div class="question">Q25: Difference between <code>&lt;script&gt;</code> and <code>&lt;noscript&gt;</code>?</div>
+  <div class="answer">
+    &lt;script&gt; embeds JS.<br>
+    &lt;noscript&gt; shows content if JS is disabled.
+  </div>
+
+  <div class="question">Q26: What is the difference between <code>&lt;link&gt;</code> and <code>&lt;a&gt;</code>?</div>
+  <div class="answer">&lt;link&gt; is used for CSS files; &lt;a&gt; is for hyperlinks.</div>
+
+  <div class="question">Q27: What is the difference between <code>&lt;head&gt;</code> and <code>&lt;body&gt;</code>?</div>
+  <div class="answer">&lt;head&gt; contains metadata; &lt;body&gt; contains visible content.</div>
+
+  <div class="question">Q28: Difference between <code>&lt;em&gt;</code> and <code>&lt;strong&gt;</code>?</div>
+  <div class="answer"><code>&lt;em&gt;</code> emphasizes text; <code>&lt;strong&gt;</code> indicates importance.</div>
+
+  <div class="question">Q29: What is <code>&lt;iframe&gt;</code>?</div>
+  <div class="answer">Used to embed another HTML page inside a page.</div>
+  <code>&lt;iframe src="page.html" width="600"&gt;&lt;/iframe&gt;</code>
+
+  <div class="question">Q30: Difference between <code>&lt;section&gt;</code> and <code>&lt;div&gt;</code>?</div>
+  <div class="answer"><code>&lt;section&gt;</code> is semantic; <code>&lt;div&gt;</code> is non-semantic.</div>
+
+  <hr>
+
+  <!-- Section 3: Forms & Input (Q31–Q50) -->
+  <h2>Section 3: Forms & Input (Q31–Q50)</h2>
+
+  <div class="question">Q31: How do you create a form?</div>
+  <div class="answer">
+    Use &lt;form&gt; tag with action and method attributes.
+  </div>
+  <code>
+    &lt;form action="/submit" method="post"&gt;<br>
+    &nbsp;&nbsp;&lt;input type="text" name="username"&gt;<br>
+    &nbsp;&nbsp;&lt;input type="submit"&gt;<br>
+    &lt;/form&gt;
+  </code>
+
+  <div class="question">Q32: HTML5 input types?</div>
+  <div class="answer">
+    text, password, email, number, url, date, file, color, range, tel, checkbox, radio, submit
+  </div>
+
+  <div class="question">Q33: What is <code>placeholder</code> attribute?</div>
+  <div class="answer">Shows temporary hint in input fields.</div>
+
+  <div class="question">Q34: Difference between <code>GET</code> and <code>POST</code>?</div>
+  <div class="answer">
+    GET: Appends data to URL (limited).<br>
+    POST: Sends data in request body (secure, large data).
+  </div>
+
+  <div class="question">Q35: What is <code>required</code> attribute?</div>
+  <div class="answer">Marks input as mandatory.</div>
+
+  <div class="question">Q36: What is <code>readonly</code> attribute?</div>
+  <div class="answer">Field cannot be modified, but value submitted.</div>
+
+  <div class="question">Q37: What is <code>disabled</code> attribute?</div>
+  <div class="answer">Field cannot be modified, value not submitted.</div>
+
+  <div class="question">Q38: What is <code>autocomplete</code>?</div>
+  <div class="answer">Suggests previously entered values in input fields.</div>
+
+  <div class="question">Q39: What is <code>pattern</code> attribute?</div>
+  <div class="answer">Validates input using regex.</div>
+
+  <div class="question">Q40: How to group radio buttons?</div>
+  <div class="answer">Use same <code>name</code> attribute for radio buttons.</div>
+
+  <div class="question">Q41: What is <code>&lt;fieldset&gt;</code> and <code>&lt;legend&gt;</code>?</div>
+  <div class="answer">
+    &lt;fieldset&gt; groups form elements.<br>
+    &lt;legend&gt; adds a title to fieldset.
+  </div>
+
+  <div class="question">Q42: What is <code>&lt;label&gt;</code>?</div>
+  <div class="answer">Associates text with input field for accessibility.</div>
+
+  <div class="question">Q43: How to upload file?</div>
+  <div class="answer">
+    Use <code>type="file"</code> in input.
+  </div>
+  <code>&lt;input type="file" name="upload"&gt;</code>
+
+  <div class="question">Q44: What is <code>&lt;select&gt;</code> and <code>&lt;option&gt;</code>?</div>
+  <div class="answer">
+    Dropdown list: <code>&lt;select&gt;</code> container, <code>&lt;option&gt;</code> items.
+  </div>
+
+  <div class="question">Q45: What is <code>multiple</code> attribute?</div>
+  <div class="answer">Allows selecting multiple options in select or file input.</div>
+
+  <div class="question">Q46: Difference between <code>&lt;input&gt;</code> and <code>&lt;textarea&gt;</code>?</div>
+  <div class="answer"><code>&lt;input&gt;</code> single line, <code>&lt;textarea&gt;</code> multi-line text.</div>
+
+  <div class="question">Q47: What is <code>&lt;button&gt;</code>?</div>
+  <div class="answer">Clickable button, can have text or HTML content.</div>
+
+  <div class="question">Q48: Difference between <code>submit</code> and <code>button</code>?</div>
+  <div class="answer">submit sends form data, button does not unless JS used.</div>
+
+  <div class="question">Q49: What is <code>&lt;datalist&gt;</code>?</div>
+  <div class="answer">Provides autocomplete options for input.</div>
+
+  <div class="question">Q50: How to prevent form submission?</div>
+  <div class="answer">Use JS: <code>event.preventDefault()</code></div>
+
+  <hr>
+
+  <!-- Section 4: Multimedia & Media Tags (Q51–Q60) -->
+  <h2>Section 4: Multimedia & Media Tags (Q51–Q60)</h2>
+
+  <div class="question">Q51: How to add an image?</div>
+  <div class="answer">&lt;img&gt; tag with src and alt.</div>
+  <code>&lt;img src="image.jpg" alt="Description" width="300"&gt;</code>
+
+  <div class="question">Q52: How to add video?</div>
+  <div class="answer">&lt;video&gt; with controls.</div>
+  <code>
+    &lt;video width="400" controls&gt;<br>
+    &nbsp;&nbsp;&lt;source src="movie.mp4" type="video/mp4"&gt;<br>
+    &nbsp;&nbsp;Your browser does not support video tag.<br>
+    &lt;/video&gt;
+  </code>
+
+  <div class="question">Q53: How to add audio?</div>
+  <div class="answer">&lt;audio&gt; with controls.</div>
+  <code>
+    &lt;audio controls&gt;<br>
+    &nbsp;&nbsp;&lt;source src="sound.mp3" type="audio/mpeg"&gt;<br>
+    &nbsp;&nbsp;Your browser does not support audio.<br>
+    &lt;/audio&gt;
+  </code>
+
+  <div class="question">Q54: What is <code>&lt;canvas&gt;</code>?</div>
+  <div class="answer">Used for drawing graphics with JS.</div>
+
+  <div class="question">Q55: What is <code>&lt;figure&gt;</code> and <code>&lt;figcaption&gt;</code>?</div>
+  <div class="answer">&lt;figure&gt; groups media, &lt;figcaption&gt; captions it.</div>
+
+  <div class="question">Q56: Difference between <code>&lt;embed&gt;</code> and <code>&lt;object&gt;</code>?</div>
+  <div class="answer">&lt;embed&gt; embeds media; &lt;object&gt; can embed other HTML or media.</div>
+
+  <div class="question">Q57: How to embed a YouTube video?</div>
+  <div class="answer">Use <code>&lt;iframe&gt;</code> with YouTube link.</div>
+
+  <div class="question">Q58: What is <code>&lt;source&gt;</code>?</div>
+  <div class="answer">Specifies multiple media sources for <code>&lt;video&gt;</code> or <code>&lt;audio&gt;</code>.</div>
+
+  <div class="question">Q59: Difference between <code>&lt;picture&gt;</code> and <code>&lt;img&gt;</code>?</div>
+  <div class="answer">&lt;picture&gt; allows multiple sources for responsive images.</div>
+
+  <div class="question">Q60: What is autoplay attribute?</div>
+  <div class="answer">Plays media automatically when page loads.</div>
+
+  <hr>
+
+  <!-- Section 5: Semantic HTML (Q61–Q70) -->
+  <h2>Section 5: Semantic HTML (Q61–Q70)</h2>
+
+  <div class="question">Q61: What is semantic HTML?</div>
+  <div class="answer">HTML that clearly describes meaning, e.g., &lt;header&gt;, &lt;footer&gt;.</div>
+
+  <div class="question">Q62: Benefits of semantic HTML?</div>
+  <div class="answer">Accessibility, SEO, readability.</div>
+
+  <div class="question">Q63: Difference between <code>&lt;article&gt;</code> and <code>&lt;section&gt;</code>?</div>
+  <div class="answer">&lt;article&gt; is independent content; &lt;section&gt; is thematic group.</div>
+
+  <div class="question">Q64: What is <code>&lt;aside&gt;</code>?</div>
+  <div class="answer">Sidebar content related to main content.</div>
+
+  <div class="question">Q65: What is <code>&lt;nav&gt;</code>?</div>
+  <div class="answer">Navigation links section.</div>
+
+  <div class="question">Q66: What is <code>&lt;main&gt;</code>?</div>
+  <div class="answer">Main content of the page (unique per page).</div>
+
+  <div class="question">Q67: What is <code>&lt;footer&gt;</code>?</div>
+  <div class="answer">Footer content, usually copyright or links.</div>
+
+  <div class="question">Q68: What is <code>&lt;header&gt;</code>?</div>
+  <div class="answer">Top section of page or article, usually contains title/navigation.</div>
+
+  <div class="question">Q69: Difference between <code>&lt;div&gt;</code> and semantic elements?</div>
+  <div class="answer"><code>&lt;div&gt;</code> has no meaning; semantic tags describe content meaning.</div>
+
+  <div class="question">Q70: Why use semantic HTML?</div>
+  <div class="answer">Improves accessibility, SEO, maintainability.</div>
+
+  <hr>
+
+  <!-- Section 6: HTML5 Features & APIs (Q71–Q85) -->
+  <h2>Section 6: HTML5 Features & APIs (Q71–Q85)</h2>
+
+  <div class="question">Q71: What are new HTML5 form input types?</div>
+  <div class="answer">email, url, number, range, date, datetime-local, month, week, color, search, tel.</div>
+
+  <div class="question">Q72: What is localStorage?</div>
+  <div class="answer">Stores data locally in browser, persists after reload.</div>
+
+  <div class="question">Q73: What is sessionStorage?</div>
+  <div class="answer">Stores data locally per session, cleared on tab close.</div>
+
+  <div class="question">Q74: What is canvas API?</div>
+  <div class="answer">Used to draw graphics, charts, animations using JS.</div>
+
+  <div class="question">Q75: What is drag-and-drop API?</div>
+  <div class="answer">Allows dragging elements using HTML5 attributes and JS events.</div>
+
+  <div class="question">Q76: What is geolocation API?</div>
+  <div class="answer">Provides user’s location coordinates with permission.</div>
+
+  <div class="question">Q77: What are semantic form elements in HTML5?</div>
+  <div class="answer">&lt;datalist&gt;, &lt;output&gt;, &lt;progress&gt;, &lt;meter&gt;.</div>
+
+  <div class="question">Q78: What is <code>&lt;progress&gt;</code>?</div>
+  <div class="answer">Displays task progress (0–100%).</div>
+  <code>&lt;progress value="70" max="100"&gt;&lt;/progress&gt;</code>
+
+  <div class="question">Q79: What is <code>&lt;meter&gt;</code>?</div>
+  <div class="answer">Represents a scalar measurement within a range.</div>
+
+  <div class="question">Q80: What is <code>&lt;output&gt;</code>?</div>
+  <div class="answer">Displays result of a calculation.</div>
+
+  <div class="question">Q81: What are <code>&lt;details&gt;</code> and <code>&lt;summary&gt;</code>?</div>
+  <div class="answer">Create collapsible content with summary.</div>
+
+  <div class="question">Q82: What is <code>&lt;mark&gt;</code>?</div>
+  <div class="answer">Highlights text.</div>
+
+  <div class="question">Q83: What is <code>&lt;time&gt;</code>?</div>
+  <div class="answer">Represents datetime information.</div>
+
+  <div class="question">Q84: What is <code>&lt;template&gt;</code>?</div>
+  <div class="answer">Holds HTML code to be instantiated later using JS.</div>
+
+  <div class="question">Q85: What is <code>&lt;slot&gt;</code>?</div>
+  <div class="answer">Used in Web Components to define placeholder content.</div>
+
+  <hr>
+
+  <!-- Section 7: Miscellaneous / Advanced (Q86–Q100) -->
+  <h2>Section 7: Miscellaneous / Advanced (Q86–Q100)</h2>
+
+  <div class="question">Q86: What is semantic difference between <code>&lt;b&gt;</code> and <code>&lt;strong&gt;</code>?</div>
+  <div class="answer"><code>&lt;b&gt;</code> purely visual, <code>&lt;strong&gt;</code> is meaningful importance.</div>
+
+  <div class="question">Q87: Difference between HTML, CSS, JS?</div>
+  <div class="answer">HTML: structure, CSS: styling, JS: interactivity.</div>
+
+  <div class="question">Q88: What is viewport meta tag?</div>
+  <div class="answer">Controls layout on mobile devices.</div>
+  <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code>
+
+  <div class="question">Q89: Difference between <code>inline</code>, <code>block</code>, <code>inline-block</code>?</div>
+  <div class="answer">
+    Inline: flows in line.<br>
+    Block: full width.<br>
+    Inline-block: inline but accepts width/height.
+  </div>
+
+  <div class="question">Q90: What is <code>&lt;base&gt;</code> tag?</div>
+  <div class="answer">Specifies base URL for relative links.</div>
+
+  <div class="question">Q91: What is <code>&lt;meta http-equiv&gt;</code>?</div>
+  <div class="answer">Provides HTTP headers information, e.g., refresh, content-type.</div>
+
+  <div class="question">Q92: Difference between <code>&lt;br&gt;</code> and <code>&lt;p&gt;</code>?</div>
+  <div class="answer">&lt;br&gt; line break; &lt;p&gt; paragraph with margin.</div>
+
+  <div class="question">Q93: What is <code>&lt;hr&gt;</code>?</div>
+  <div class="answer">Horizontal rule / thematic break.</div>
+
+  <div class="question">Q94: Difference between <code>relative</code>, <code>absolute</code>, <code>fixed</code>, <code>sticky</code> position?</div>
+  <div class="answer">CSS positioning, not HTML, but affects layout.</div>
+
+  <div class="question">Q95: Difference between HTML entities and characters?</div>
+  <div class="answer">Entities represent special characters: &amp; &lt; &gt;</div>
+
+  <div class="question">Q96: Difference between <code>&lt;small&gt;</code> and <code>&lt;sub&gt;/&lt;sup&gt;</code>?</div>
+  <div class="answer">&lt;small&gt; smaller text, &lt;sub&gt;/&lt;sup&gt; subscript/superscript.</div>
+
+  <div class="question">Q97: Difference between <code>&lt;blockquote&gt;</code> and <code>&lt;q&gt;</code>?</div>
+  <div class="answer">&lt;blockquote&gt; for long quotes (block), &lt;q&gt; inline quotes.</div>
+
+  <div class="question">Q98: Difference between <code>&lt;cite&gt;</code> and <code>&lt;code&gt;</code>?</div>
+  <div class="answer">&lt;cite&gt; reference source, &lt;code&gt; represents code snippet.</div>
+
+  <div class="question">Q99: Difference between <code>&lt;bdi&gt;</code> and <code>&lt;bdo&gt;</code>?</div>
+  <div class="answer">&lt;bdi&gt; isolates text direction, &lt;bdo&gt; overrides text direction.</div>
+
+  <div class="question">Q100: Best practices for HTML?</div>
+  <div class="answer">
+    - Use semantic tags.<br>
+    - Keep code clean and indented.<br>
+    - Use alt attributes for images.<br>
+    - Avoid inline styles.<br>
+    - Validate HTML.
+  </div>
+
+  <hr>
+  <p><strong>End of HTML 100 Questions & Answers Documentation</strong></p>
+</body>
+</html>

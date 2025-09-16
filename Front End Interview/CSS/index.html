@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 50 CSS Interview Questions & Answers</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      padding: 20px;
+      color: #333;
+    }
+    h1, h2 {
+      color: #1e3a8a;
+    }
+    code {
+      background-color: #eef2ff;
+      padding: 2px 4px;
+      border-radius: 4px;
+      display: block;
+      margin: 5px 0 15px 0;
+    }
+    .question {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+    .answer {
+      margin-left: 10px;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #ddd;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Top 50 CSS Interview Questions & Answers</h1>
+  <p><strong>Created by:</strong> Er.AayanshVerma001</p>
+  <p><strong>Date:</strong> 16-Sep-2025</p>
+
+  <hr>
+  <h2>Section 1: Basics of CSS (Q1–Q10)</h2>
+  <div class="question">Q1: What is CSS and why is it used?</div>
+  <div class="answer">CSS (Cascading Style Sheets) is used to style HTML elements — controlling layout, colors, fonts, spacing, etc. It separates structure (HTML) from design.</div>
+
+  <div class="question">Q2: Difference between inline, internal, and external CSS?</div>
+  <div class="answer">
+    Inline: Written inside an element using style attribute.<br>
+    Internal: Written inside &lt;style&gt; tag in HTML file.<br>
+    External: Written in a separate .css file linked with &lt;link&gt;.
+  </div>
+
+  <div class="question">Q3: What are CSS selectors? Explain types of selectors.</div>
+  <div class="answer">
+    Selectors target HTML elements:<br>
+    Universal (*), Class (.classname), ID (#idname), Element (p, div), Attribute ([type=text]), Pseudo-class (:hover), Pseudo-element (::before)
+  </div>
+
+  <div class="question">Q4: Difference between relative, absolute, fixed, and sticky positioning.</div>
+  <div class="answer">
+    relative: Moves element relative to itself.<br>
+    absolute: Positions relative to nearest positioned parent.<br>
+    fixed: Stays fixed relative to viewport.<br>
+    sticky: Behaves like relative until scroll, then sticks.
+  </div>
+
+  <div class="question">Q5: What are pseudo-classes in CSS?</div>
+  <div class="answer">Define the state of an element. Example: :hover, :focus, :nth-child(2)</div>
+
+  <div class="question">Q6: What are pseudo-elements in CSS?</div>
+  <div class="answer">Style a specific part of an element. Example: ::before, ::after, ::first-letter.</div>
+
+  <div class="question">Q7: Difference between id and class.</div>
+  <div class="answer">id: Unique, used once (#id).<br>class: Reusable, applied multiple times (.class)</div>
+
+  <div class="question">Q8: What are media queries in CSS?</div>
+  <div class="answer">
+    Used for responsive design.<br>
+    <code>
+      @media (max-width: 600px) {<br>
+      &nbsp;&nbsp;body { background: lightblue; }<br>
+      }
+    </code>
+  </div>
+
+  <div class="question">Q9: Difference between em, rem, px, %, and vh/vw.</div>
+  <div class="answer">
+    px: Fixed pixels.<br>
+    em: Relative to parent font size.<br>
+    rem: Relative to root font size.<br>
+    %: Relative to parent element.<br>
+    vh/vw: % of viewport height/width.
+  </div>
+
+  <div class="question">Q10: Difference between inline-block, block, and inline elements.</div>
+  <div class="answer">
+    Block: Takes full width (div, p).<br>
+    Inline: Only as wide as content (span).<br>
+    Inline-block: Inline but allows width/height.
+  </div>
+
+  <hr>
+  <h2>Section 2: CSS Properties & Styling (Q11–Q20)</h2>
+  <div class="question">Q11: How does z-index work in CSS?</div>
+  <div class="answer">Controls stacking order. Higher z-index appears above lower. Works only with positioned elements.</div>
+
+  <div class="question">Q12: Difference between relative and absolute length units.</div>
+  <div class="answer">Absolute: Fixed (px, cm).<br>Relative: Depends on parent or root (em, rem, %)</div>
+
+  <div class="question">Q13: Difference between relative and inherit values.</div>
+  <div class="answer">relative: Positions element relative to itself.<br>inherit: Forces property to take parent’s value.</div>
+
+  <div class="question">Q14: Difference between visibility: hidden and display: none.</div>
+  <div class="answer">hidden: Element invisible but space remains.<br>none: Element removed from layout.</div>
+
+  <div class="question">Q15: Difference between opacity and rgba().</div>
+  <div class="answer">opacity: Affects entire element (including children).<br>rgba(): Affects only color transparency.</div>
+
+  <div class="question">Q16: Difference between relative and sticky.</div>
+  <div class="answer">relative: Moves relative to normal position.<br>sticky: Sticks to viewport edge when scrolling.</div>
+
+  <div class="question">Q17: Difference between CSS transitions and CSS animations.</div>
+  <div class="answer">Transition: Smooth change on event (hover).<br>Animation: Keyframes define multiple states, runs automatically.</div>
+
+  <div class="question">Q18: What are CSS gradients? Types of gradients?</div>
+  <div class="answer">Smooth color transition. Types: Linear, Radial, Conic.</div>
+
+  <div class="question">Q19: Difference between min-width, max-width, and width.</div>
+  <div class="answer">width: Fixed width.<br>min-width: Minimum limit.<br>max-width: Maximum limit.</div>
+
+  <div class="question">Q20: Difference between overflow: hidden, scroll, and auto.</div>
+  <div class="answer">hidden: Extra content cut.<br>scroll: Always shows scrollbars.<br>auto: Shows scrollbars only if needed.</div>
+
+  <hr>
+  <h2>Section 3: Advanced CSS Concepts (Q21–Q30)</h2>
+  <div class="question">Q21: Difference between Grid and Flexbox.</div>
+  <div class="answer">Flexbox: 1D (row/column).<br>Grid: 2D (rows & columns).</div>
+
+  <div class="question">Q22: When to use Flexbox vs CSS Grid?</div>
+  <div class="answer">Flexbox: Align items in one direction.<br>Grid: Complex layouts with both rows & columns.</div>
+
+  <div class="question">Q23: Difference between inline-flex and flex.</div>
+  <div class="answer">flex: Container behaves as block.<br>inline-flex: Container behaves as inline.</div>
+
+  <div class="question">Q24: What are CSS variables?</div>
+  <div class="answer">
+    Custom properties defined with --varname.<br>
+    <code>:root { --main-color: blue; }<br>div { color: var(--main-color); }</code>
+  </div>
+
+  <div class="question">Q25: Difference between absolute and relative imports in CSS.</div>
+  <div class="answer">Relative: Based on file location (../styles.css).<br>Absolute: From root (/assets/styles.css).</div>
+
+  <div class="question">Q26: Explain specificity in CSS.</div>
+  <div class="answer">Determines which CSS rule applies: Inline > ID > Class/Pseudo-class > Element.</div>
+
+  <div class="question">Q27: What are CSS combinators?</div>
+  <div class="answer">Combine selectors: Descendant (div p), Child (div > p), Adjacent sibling (div + p), General sibling (div ~ p)</div>
+
+  <div class="question">Q28: Difference between inline-style and !important.</div>
+  <div class="answer">Inline style overrides external styles.<br>!important overrides everything (last priority rule).</div>
+
+  <div class="question">Q29: Difference between relative units and viewport units.</div>
+  <div class="answer">Relative: Depend on parent (em, %).<br>Viewport: Depend on screen (vh, vw).</div>
+
+  <div class="question">Q30: How to improve CSS performance?</div>
+  <div class="answer">Minify CSS, use shorthand, avoid * selector, use external CSS, use CSS variables.</div>
+
+  <hr>
+  <h2>Section 4: Performance & Latest Features (Q31–Q50)</h2>
+
+  <div class="question">Q31: What is critical CSS?</div>
+  <div class="answer">Above-the-fold CSS that loads first for faster rendering.</div>
+
+  <div class="question">Q32: What is reflow and repaint in CSS?</div>
+  <div class="answer">Reflow: Layout recalculation.<br>Repaint: Visual update without layout change.</div>
+
+  <div class="question">Q33: Difference between relative import and CDN in CSS?</div>
+  <div class="answer">Import: Slower, blocking.<br>CDN: Faster, cached.</div>
+
+  <div class="question">Q34: Difference between inline SVG and background-image?</div>
+  <div class="answer">Inline SVG: Editable via CSS.<br>Background-image: Cannot be styled deeply.</div>
+
+  <div class="question">Q35: Explain CSS BEM methodology.</div>
+  <div class="answer">Block-Element-Modifier naming convention:<br>.block__element--modifier</div>
+
+  <div class="question">Q36: Difference between absolute units (pt, px) and responsive units (em, rem, %).</div>
+  <div class="answer">Absolute: Fixed.<br>Responsive: Scales with parent/root.</div>
+
+  <div class="question">Q37: Difference between shadow DOM and CSS scoping.</div>
+  <div class="answer">Shadow DOM encapsulates CSS; prevents leakage to global.</div>
+
+  <div class="question">Q38: Difference between inline-style and external CSS in performance.</div>
+  <div class="answer">Inline: Faster for small code.<br>External: Better caching & maintainability.</div>
+
+  <div class="question">Q39: What is CSS containment (contain property)?</div>
+  <div class="answer">Limits browser rendering scope for performance.</div>
+
+  <div class="question">Q40: What is CSS Subgrid?</div>
+  <div class="answer">Allows nested grids to align with parent grid tracks.</div>
+
+  <div class="question">Q41: What is object-fit property?</div>
+  <div class="answer">Controls how images/videos fit container (cover, contain).</div>
+
+  <div class="question">Q42: Difference between clip-path and mask in CSS?</div>
+  <div class="answer">clip-path: Crops shape.<br>mask: Uses alpha transparency to show/hide parts.</div>
+
+  <div class="question">Q43: What are CSS logical properties?</div>
+  <div class="answer">Writing-mode aware properties (e.g., margin-inline-start).</div>
+
+  <div class="question">Q44: What is CSS Houdini?</div>
+  <div class="answer">API to extend CSS and write custom styles with JavaScript.</div>
+
+  <div class="question">Q45: What are CSS container queries?</div>
+  <div class="answer">Like media queries, but based on parent container size.</div>
+
+  <div class="question">Q46: Difference between Grid Auto-placement and Manual placement.</div>
+  <div class="answer">Auto: Browser places items automatically.<br>Manual: Developer defines grid-row & grid-column.</div>
+
+  <div class="question">Q47: Difference between transform, translate, and position.</div>
+  <div class="answer">transform/translate: Moves visually, doesn’t affect layout.<br>position: Changes layout flow.</div>
+
+  <div class="question">Q48: Difference between relative color syntax and traditional colors.</div>
+  <div class="answer">Relative color syntax allows color adjustment based on another color.</div>
+
+  <div class="question">Q49: Difference between inline-flex and flex container?</div>
+  <div class="answer">flex: block-level container.<br>inline-flex: inline-level container.</div>
+
+  <div class="question">Q50: What is the future of CSS (upcoming features)?</div>
+  <div class="answer">Container queries, nesting, subgrid, color functions, and Houdini API.</div>
+
+  <hr>
+  <p><strong>Created by Er.Aayansh Verma </strong></p>
+</body>
+</html>

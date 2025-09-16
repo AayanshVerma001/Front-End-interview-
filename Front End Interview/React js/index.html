@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 50 React.js Interview Questions & Answers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    h1, h2 {
+      color: #61dafb;
+    }
+    .question {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+    .answer {
+      margin-left: 15px;
+      margin-bottom: 10px;
+    }
+    code {
+      display: block;
+      background-color: #e9ecef;
+      padding: 5px;
+      border-radius: 4px;
+      margin-top: 5px;
+      margin-bottom: 10px;
+    }
+    hr {
+      border-top: 1px solid #dee2e6;
+      margin: 25px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Top 50 React.js Interview Questions & Answers</h1>
+  <p><strong>Created by:</strong> Er.AayanshVerma001</p>
+  <p><strong>Date:</strong> 16-Sep-2025</p>
+
+  <hr>
+  <h2>Section 1: Basics of React (Q1–Q10)</h2>
+  <div class="question">Q1: What is React.js?</div>
+  <div class="answer">
+    React.js is an open-source JavaScript library developed by Facebook in 2013. It is mainly used for building single-page applications (SPAs) and user interfaces. React follows a component-based architecture where the UI is divided into reusable components. It improves performance using Virtual DOM.
+  </div>
+
+  <div class="question">Q2: What are the main features of React?</div>
+  <div class="answer">
+    Component-based architecture → Reusable UI blocks.<br>
+    Virtual DOM → Efficient UI updates.<br>
+    One-way data binding → Predictable data flow.<br>
+    JSX → HTML inside JavaScript.<br>
+    Hooks → Functional components can use state & lifecycle.<br>
+    Cross-platform support → React Native for mobile apps.
+  </div>
+
+  <div class="question">Q3: What is JSX?</div>
+  <div class="answer">
+    JSX (JavaScript XML) allows writing HTML-like code in JavaScript.<br>
+    Example:
+    <code>
+      const element = &lt;h1&gt;Hello, World!&lt;/h1&gt;;
+    </code>
+  </div>
+
+  <div class="question">Q4: What is the Virtual DOM?</div>
+  <div class="answer">
+    Virtual DOM is a lightweight copy of the real DOM. React compares the new Virtual DOM with the old one and updates only the changed nodes, improving performance.
+  </div>
+
+  <div class="question">Q5: What are components in React?</div>
+  <div class="answer">
+    Components are independent, reusable pieces of UI.<br>
+    Functional Components → Use hooks for state/lifecycle.<br>
+    Class Components → Use this.state and lifecycle methods.
+  </div>
+
+  <div class="question">Q6: Difference between Class and Functional Components?</div>
+  <div class="answer">
+    <strong>Class:</strong> ES6 class, uses this.state, lifecycle methods, slightly heavier.<br>
+    <strong>Functional:</strong> JS function, uses useState/useEffect, lightweight, preferred.
+  </div>
+
+  <div class="question">Q7: What are props in React?</div>
+  <div class="answer">
+    Props are read-only attributes passed from parent to child.<br>
+    Example:
+    <code>
+      function Welcome(props) {<br>
+      &nbsp;&nbsp;return &lt;h1&gt;Hello, {props.name}&lt;/h1&gt;;<br>
+      }
+    </code>
+  </div>
+
+  <div class="question">Q8: What is state in React?</div>
+  <div class="answer">
+    State is mutable data managed inside a component.<br>
+    Example:
+    <code>
+      const [count, setCount] = useState(0);
+    </code>
+  </div>
+
+  <div class="question">Q9: Difference between Props and State?</div>
+  <div class="answer">
+    Props: Immutable, from parent, external.<br>
+    State: Mutable, internal to component.
+  </div>
+
+  <div class="question">Q10: What is lifting state up?</div>
+  <div class="answer">
+    Moving state to a common parent to share data among multiple components, passed down as props.
+  </div>
+
+  <hr>
+  <h2>Section 2: React Hooks (Q11–Q15)</h2>
+  <div class="question">Q11: What are React Hooks?</div>
+  <div class="answer">
+    Hooks are special functions that let functional components use state and lifecycle methods.<br>
+    Common hooks: useState, useEffect, useContext, useRef, useMemo, useCallback.
+  </div>
+
+  <div class="question">Q12: Explain useState with example.</div>
+  <div class="answer">
+    <code>
+      function Counter() {<br>
+      &nbsp;&nbsp;const [count, setCount] = useState(0);<br>
+      &nbsp;&nbsp;return (&lt;div&gt;&lt;p&gt;{count}&lt;/p&gt;&lt;button onClick={() =&gt; setCount(count + 1)&gt;Increase&lt;/button&gt;&lt;/div&gt;);<br>
+      }
+    </code>
+  </div>
+
+  <div class="question">Q13: Explain useEffect with example.</div>
+  <div class="answer">
+    <code>
+      useEffect(() =&gt; {<br>
+      &nbsp;&nbsp;console.log("Component mounted");<br>
+      &nbsp;&nbsp;return () =&gt; console.log("Component unmounted");<br>
+      }, []);
+    </code>
+  </div>
+
+  <div class="question">Q14: Difference between useMemo and useCallback?</div>
+  <div class="answer">
+    useMemo: Caches the result of a computation.<br>
+    useCallback: Caches a function reference. Both optimize performance.
+  </div>
+
+  <div class="question">Q15: What is a custom hook?</div>
+  <div class="answer">
+    A custom hook is a function starting with "use" to encapsulate reusable logic.<br>
+    Example: useFetchData, useAuth.
+  </div>
+
+  <hr>
+  <h2>Section 3: Advanced React Concepts (Q16–Q25)</h2>
+  <div class="question">Q16: What is React Router?</div>
+  <div class="answer">
+    React Router is a library for navigation in React apps.<br>
+    Example: <code>&lt;Route path="/home" element=&lt;Home /&gt; /&gt;</code>
+  </div>
+
+  <div class="question">Q17: What are Higher-Order Components (HOC)?</div>
+  <div class="answer">Functions that take a component and return a new enhanced component. Used for code reuse.</div>
+
+  <div class="question">Q18: What is Context API?</div>
+  <div class="answer">
+    Provides global data without props drilling.<br>
+    <code>const UserContext = React.createContext();</code>
+  </div>
+
+  <div class="question">Q19: Difference between Context API and Redux?</div>
+  <div class="answer">
+    Context API: Small apps, simple state sharing.<br>
+    Redux: Centralized state management, large apps.
+  </div>
+
+  <div class="question">Q20: What is Redux?</div>
+  <div class="answer">
+    Predictable state management library. Principles: single source of truth, read-only state, changes via reducers.
+  </div>
+
+  <div class="question">Q21: Explain the Redux flow.</div>
+  <div class="answer">
+    Component dispatches action → Reducer updates store → Store notifies component → Re-render
+  </div>
+
+  <div class="question">Q22: What is lazy loading in React?</div>
+  <div class="answer">
+    Load components only when needed.<br>
+    <code>const Home = React.lazy(() =&gt; import('./Home'));</code>
+  </div>
+
+  <div class="question">Q23: What is code splitting?</div>
+  <div class="answer">
+    Breaks app into smaller chunks so users download only needed code.
+  </div>
+
+  <div class="question">Q24: What is reconciliation in React?</div>
+  <div class="answer">
+    Efficient DOM updates by comparing Virtual DOM with previous state.
+  </div>
+
+  <div class="question">Q25: Difference between SPA and MPA?</div>
+  <div class="answer">
+    SPA: Single page, dynamic updates, faster.<br>
+    MPA: Multiple pages, server reloads, slower.
+  </div>
+
+  <hr>
+  <h2>Section 4: Performance & Optimization (Q26–Q30)</h2>
+  <div class="question">Q26: How to optimize performance in React?</div>
+  <div class="answer">
+    React.memo, useMemo & useCallback, code splitting, lazy loading, avoid unnecessary re-renders.
+  </div>
+
+  <div class="question">Q27: What is React.memo?</div>
+  <div class="answer">HOC that prevents re-rendering if props haven't changed.</div>
+
+  <div class="question">Q28: What is shouldComponentUpdate()?</div>
+  <div class="answer">Class lifecycle method to decide if component should re-render.</div>
+
+  <div class="question">Q29: Difference between Pure Component and Normal Component?</div>
+  <div class="answer">
+    Normal: Always re-renders.<br>
+    Pure: Shallow comparison, avoids unnecessary re-renders.
+  </div>
+
+  <div class="question">Q30: Difference between controlled and uncontrolled components?</div>
+  <div class="answer">
+    Controlled: State managed by React.<br>
+    Uncontrolled: State managed by DOM.
+  </div>
+
+  <hr>
+  <h2>Section 5: React Lifecycle (Q31–Q35)</h2>
+  <div class="question">Q31: What are lifecycle methods in React?</div>
+  <div class="answer">
+    Mounting, Updating, Unmounting phases.<br>
+    Common: componentDidMount, componentDidUpdate, componentWillUnmount
+  </div>
+
+  <div class="question">Q32: Difference between componentDidMount and componentWillUnmount?</div>
+  <div class="answer">
+    componentDidMount: Runs after render.<br>
+    componentWillUnmount: Runs before component removed.
+  </div>
+
+  <div class="question">Q33: Explain getDerivedStateFromProps()</div>
+  <div class="answer">Static lifecycle method that updates state from props changes.</div>
+
+  <div class="question">Q34: Explain error boundaries in React.</div>
+  <div class="answer">Components that catch JS errors in children and display fallback UI.</div>
+
+  <div class="question">Q35: What is React Fiber?</div>
+  <div class="answer">Reimplementation of React core algorithm for smoother rendering and async updates.</div>
+
+  <hr>
+  <h2>Section 6: Miscellaneous (Q36–Q50)</h2>
+  <div class="question">Q36: What is reconciliation algorithm (diffing)?</div>
+  <div class="answer">Compare old and new Virtual DOM, update only changed nodes.</div>
+
+  <div class="question">Q37: What is hydration in React?</div>
+  <div class="answer">Server-rendered HTML reused on client, event listeners attached.</div>
+
+  <div class="question">Q38: Difference between useRef and createRef?</div>
+  <div class="answer">useRef: functional, persists across renders.<br>createRef: class, resets on re-render.</div>
+
+  <div class="question">Q39: What are portals in React?</div>
+  <div class="answer">Render children outside parent DOM hierarchy, e.g., modals, tooltips.</div>
+
+  <div class="question">Q40: What are fragments in React?</div>
+  <div class="answer">Group elements without extra DOM nodes.<br><code>&lt;&gt;&lt;/&gt;</code></div>
+
+  <div class="question">Q41: Difference between SSR and CSR?</div>
+  <div class="answer">SSR: Server renders HTML, better SEO.<br>CSR: Client renders HTML via JS, faster interactions.</div>
+
+  <div class="question">Q42: What is Next.js?</div>
+  <div class="answer">React framework for SSR, static site generation, routing, optimization.</div>
+
+  <div class="question">Q43: What is React Native?</div>
+  <div class="answer">Framework for mobile apps, compiles to native iOS/Android code.</div>
+
+  <div class="question">Q44: What is Flux architecture?</div>
+  <div class="answer">Data flow pattern: Dispatcher → Store → View. Redux based on Flux.</div>
+
+  <div class="question">Q45: What is prop drilling?</div>
+  <div class="answer">Passing props unnecessarily through multiple levels. Solved with Context or Redux.</div>
+
+  <div class="question">Q46: What are controlled/uncontrolled inputs?</div>
+  <div class="answer">Controlled: React state manages input.<br>Uncontrolled: DOM manages input.</div>
+
+  <div class="question">Q47: Difference between React and Angular?</div>
+  <div class="answer">React: Library, virtual DOM, one-way binding.<br>Angular: Framework, real DOM, two-way binding.</div>
+
+  <div class="question">Q48: Difference between React and Vue?</div>
+  <div class="answer">React: Library, JSX.<br>Vue: Framework, simpler syntax, directives.</div>
+
+  <div class="question">Q49: What is server-side rendering in React?</div>
+  <div class="answer">Server generates HTML, React hydrates client. Improves SEO & performance.</div>
+
+  <div class="question">Q50: What are best practices in React?</div>
+  <div class="answer">
+    Break UI into reusable components.<br>
+    Keep components small & focused.<br>
+    Use hooks instead of class lifecycle.<br>
+    Optimize re-renders with memoization.<br>
+    Organize code & follow clean folder structure.
+  </div>
+
+  <hr>
+  <p><strong>End of Top 50 React.js Interview Questions & Answers</strong></p>
+</body>
+</html>

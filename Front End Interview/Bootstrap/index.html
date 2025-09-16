@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 50 Bootstrap Interview Questions & Answers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    h1, h2 {
+      color: #0d6efd;
+    }
+    .question {
+      font-weight: bold;
+      margin-top: 15px;
+    }
+    .answer {
+      margin-left: 15px;
+      margin-bottom: 10px;
+    }
+    code {
+      display: block;
+      background-color: #e9ecef;
+      padding: 5px;
+      border-radius: 4px;
+      margin-top: 5px;
+      margin-bottom: 10px;
+    }
+    hr {
+      border-top: 1px solid #dee2e6;
+      margin: 25px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Top 50 Bootstrap Interview Questions & Answers</h1>
+  <p><strong>Created by:</strong> Er.AayanshVerma001</p>
+  <p><strong>Date:</strong> 16-Sep-2025</p>
+
+  <hr>
+  <h2>Section 1: Basics of Bootstrap (Q1–Q5)</h2>
+  <div class="question">Q1: What is Bootstrap? Why is it used?</div>
+  <div class="answer">Bootstrap is a free, open-source CSS framework for responsive web design. It provides ready-to-use components (grid system, buttons, forms, modals, etc.).</div>
+
+  <div class="question">Q2: Who developed Bootstrap?</div>
+  <div class="answer">Developed by Twitter engineers Mark Otto and Jacob Thornton in 2011.</div>
+
+  <div class="question">Q3: What are the key features of Bootstrap?</div>
+  <div class="answer">Responsive design, grid system, prebuilt components, cross-browser compatibility, utility classes, customization.</div>
+
+  <div class="question">Q4: Difference between Bootstrap 4 and Bootstrap 5.</div>
+  <div class="answer">Bootstrap 5 removed jQuery, supports vanilla JS, added utility API, improved grid system, new icons support.</div>
+
+  <div class="question">Q5: Difference between Bootstrap and CSS.</div>
+  <div class="answer">CSS: Custom styling, written manually.<br>Bootstrap: Prebuilt responsive design framework with ready styles.</div>
+
+  <hr>
+  <h2>Section 2: Grid System (Q6–Q10)</h2>
+  <div class="question">Q6: What is the Bootstrap Grid system?</div>
+  <div class="answer">A 12-column layout system for responsive design.</div>
+
+  <div class="question">Q7: What are the breakpoints in Bootstrap 5?</div>
+  <div class="answer">
+    Extra small (xs): &lt;576px<br>
+    Small (sm): ≥576px<br>
+    Medium (md): ≥768px<br>
+    Large (lg): ≥992px<br>
+    Extra large (xl): ≥1200px<br>
+    Extra extra large (xxl): ≥1400px
+  </div>
+
+  <div class="question">Q8: How to create a responsive column layout?</div>
+  <div class="answer">
+    <code>
+      &lt;div class="row"&gt;<br>
+      &nbsp;&nbsp;&lt;div class="col-md-6"&gt;Left&lt;/div&gt;<br>
+      &nbsp;&nbsp;&lt;div class="col-md-6"&gt;Right&lt;/div&gt;<br>
+      &lt;/div&gt;
+    </code>
+  </div>
+
+  <div class="question">Q9: Difference between container and container-fluid?</div>
+  <div class="answer">container: Fixed-width container.<br>container-fluid: Full-width container (100%).</div>
+
+  <div class="question">Q10: How do offset classes work?</div>
+  <div class="answer">
+    They add spacing to left.<br>
+    <code>&lt;div class="col-md-4 offset-md-2"&gt;&lt;/div&gt;</code>
+  </div>
+
+  <hr>
+  <h2>Section 3: Components (Q11–Q20)</h2>
+  <div class="question">Q11: What are Bootstrap buttons?</div>
+  <div class="answer">
+    Styled using .btn classes.<br>
+    <code>&lt;button class="btn btn-primary"&gt;Click&lt;/button&gt;</code>
+  </div>
+
+  <div class="question">Q12: What are Bootstrap cards?</div>
+  <div class="answer">Flexible content containers with header, body, footer.</div>
+
+  <div class="question">Q13: What are Bootstrap modals?</div>
+  <div class="answer">Popup dialog boxes triggered by buttons/links.</div>
+
+  <div class="question">Q14: What are Bootstrap alerts?</div>
+  <div class="answer">
+    Predefined messages for success, warning, error.<br>
+    <code>&lt;div class="alert alert-success"&gt;Success!&lt;/div&gt;</code>
+  </div>
+
+  <div class="question">Q15: What are Bootstrap badges?</div>
+  <div class="answer">Small count/label indicators, used with buttons.</div>
+
+  <div class="question">Q16: What are Bootstrap spinners?</div>
+  <div class="answer">Loading indicators using .spinner-border or .spinner-grow.</div>
+
+  <div class="question">Q17: What is a Bootstrap carousel?</div>
+  <div class="answer">A slideshow component for cycling images/content.</div>
+
+  <div class="question">Q18: What is a Bootstrap accordion?</div>
+  <div class="answer">Collapsible content container.</div>
+
+  <div class="question">Q19: What are Bootstrap tooltips?</div>
+  <div class="answer">Small popups on hover, enabled with JavaScript.</div>
+
+  <div class="question">Q20: What are Bootstrap progress bars?</div>
+  <div class="answer">Visual indicators of progress using .progress.</div>
+
+  <hr>
+  <h2>Section 4: Utilities & Helpers (Q21–Q25)</h2>
+  <div class="question">Q21: What are utility classes?</div>
+  <div class="answer">Predefined classes for spacing, colors, text alignment. Example: m-3, p-2, text-center.</div>
+
+  <div class="question">Q22: Difference between .d-none, .invisible, .visually-hidden?</div>
+  <div class="answer">d-none: Removes element completely.<br>invisible: Hides but space remains.<br>visually-hidden: Hides visually but accessible to screen readers.</div>
+
+  <div class="question">Q23: How does Bootstrap handle responsive typography?</div>
+  <div class="answer">Classes like .text-sm-start, .text-md-center.</div>
+
+  <div class="question">Q24: What are Bootstrap color utilities?</div>
+  <div class="answer">.text-primary, .bg-danger, .border-success.</div>
+
+  <div class="question">Q25: Difference between .float-start, .float-end, and .clearfix?</div>
+  <div class="answer">Floats elements left, right, and clears floats.</div>
+
+  <hr>
+  <h2>Section 5: Forms (Q26–Q30)</h2>
+  <div class="question">Q26: How are forms styled?</div>
+  <div class="answer">Using .form-control, .form-group, .form-check.</div>
+
+  <div class="question">Q27: Difference between .form-control and .form-select?</div>
+  <div class="answer">.form-control: Input fields.<br>.form-select: Dropdowns.</div>
+
+  <div class="question">Q28: What are input groups?</div>
+  <div class="answer">Allow combining text/buttons with input fields.</div>
+
+  <div class="question">Q29: What are form validation classes?</div>
+  <div class="answer">.is-valid, .is-invalid, .was-validated.</div>
+
+  <div class="question">Q30: How to make inline forms?</div>
+  <div class="answer">Add .form-inline (Bootstrap 4) / use .row (Bootstrap 5).</div>
+
+  <hr>
+  <h2>Section 6: JavaScript in Bootstrap (Q31–Q35)</h2>
+  <div class="question">Q31: Does Bootstrap 5 use jQuery?</div>
+  <div class="answer">No, Bootstrap 5 uses Vanilla JavaScript.</div>
+
+  <div class="question">Q32: How to initialize tooltips/popovers?</div>
+  <div class="answer">
+    <code>var tooltip = new bootstrap.Tooltip(document.querySelector('#myTooltip'))</code>
+  </div>
+
+  <div class="question">Q33: Difference between modal and popover?</div>
+  <div class="answer">Modal: Full dialog overlay.<br>Popover: Small popup near element.</div>
+
+  <div class="question">Q34: Difference between carousel and slideshow?</div>
+  <div class="answer">Both cycle images, but carousel includes controls and indicators.</div>
+
+  <div class="question">Q35: How to close a modal programmatically?</div>
+  <div class="answer">
+    <code>
+      var myModal = bootstrap.Modal.getInstance(document.getElementById('myModal'))<br>
+      myModal.hide();
+    </code>
+  </div>
+
+  <hr>
+  <h2>Section 7: Advanced Bootstrap (Q36–Q40)</h2>
+  <div class="question">Q36: What is Bootstrap Flexbox utility?</div>
+  <div class="answer">Classes like .d-flex, .justify-content-between, .align-items-center.</div>
+
+  <div class="question">Q37: What are order classes?</div>
+  <div class="answer">.order-1, .order-2 to change order of flex items.</div>
+
+  <div class="question">Q38: What is Bootstrap’s spacing system?</div>
+  <div class="answer">Uses m (margin) and p (padding) with 0–5 scale. Example: mt-3, p-4.</div>
+
+  <div class="question">Q39: Difference between .row and .g-0?</div>
+  <div class="answer">.row: Creates gutters between columns.<br>.g-0: Removes all gutters.</div>
+
+  <div class="question">Q40: How to make images responsive?</div>
+  <div class="answer">Use .img-fluid class.</div>
+
+  <hr>
+  <h2>Section 8: Miscellaneous (Q41–Q50)</h2>
+  <div class="question">Q41: What is Bootstrap Reboot?</div>
+  <div class="answer">A reset CSS that normalizes browser styles.</div>
+
+  <div class="question">Q42: Difference between Bootstrap CDN and local installation?</div>
+  <div class="answer">CDN: Loads from external link, faster.<br>Local: Installed files, more control.</div>
+
+  <div class="question">Q43: What are Bootstrap icons?</div>
+  <div class="answer">Official icon library introduced in Bootstrap 5.</div>
+
+  <div class="question">Q44: How do you customize Bootstrap?</div>
+  <div class="answer">Using Sass variables or by overriding classes.</div>
+
+  <div class="question">Q45: Difference between Bootstrap themes and templates?</div>
+  <div class="answer">Theme: Pre-styled CSS for components.<br>Template: Complete webpage design.</div>
+
+  <div class="question">Q46: How to center a div in Bootstrap?</div>
+  <div class="answer">Use .d-flex justify-content-center align-items-center.</div>
+
+  <div class="question">Q47: What is Bootstrap breadcrumb?</div>
+  <div class="answer">Navigation component showing current page location.</div>
+
+  <div class="question">Q48: How to use dark mode in Bootstrap 5?</div>
+  <div class="answer">Use .bg-dark, .text-light, or switch variables.</div>
+
+  <div class="question">Q49: Difference between sticky and fixed navbar?</div>
+  <div class="answer">Sticky: Sticks only when scrolling.<br>Fixed: Always fixed to top/bottom.</div>
+
+  <div class="question">Q50: Why should companies use Bootstrap?</div>
+  <div class="answer">Faster development, consistent design, cross-browser support, responsive, easy maintenance.</div>
+
+  <hr>
+  <p><strong>End of Top 50 Bootstrap Interview Questions & Answers</strong></p>
+</body>
+</html>

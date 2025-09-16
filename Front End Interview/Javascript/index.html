@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>100 JavaScript Interview Q&A — Technical Documentation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    :root{
+      --bg1:#e0f7fa; --bg2:#fce4ec; --accent1:#007bff; --accent2:#ff4081;
+      --card:#ffffff; --muted:#555;
+      font-family: "Inter", Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:#111}
+    header{padding:36px 20px 18px;text-align:center}
+    header h1{font-size:30px;margin:0;
+      background:linear-gradient(90deg,var(--accent1),var(--accent2));
+      -webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .subtitle{margin-top:8px;color:var(--muted)}
+    .controls{margin-top:18px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+    .controls input{padding:10px 14px;border-radius:8px;border:1px solid #dcdcdc;width:260px;font-size:14px}
+    .controls button{padding:10px 14px;border-radius:8px;border:none;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;font-weight:600;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+    main{max-width:980px;margin:28px auto;padding:0 18px 60px}
+    .meta{color:var(--muted);font-size:13px;text-align:center;margin-bottom:14px}
+    details.qa{background:var(--card);border-radius:10px;padding:14px 16px;margin-bottom:12px;border:1px solid #e7e7e7;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    details.qa summary{cursor:pointer;display:flex;align-items:center;gap:12px;list-style:none;outline:none}
+    .qnum{width:46px;height:46px;border-radius:8px;background:linear-gradient(135deg,#f3f7ff,#eef0ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent1);flex:0 0 46px}
+    .qtitle{font-weight:700;font-size:15px}
+    .ans{margin-top:10px;color:#1f2937;line-height:1.6;font-size:14px}
+    .ans code{background:#f3f4f6;padding:2px 6px;border-radius:6px;font-family: monospace;font-size:13px}
+    footer{max-width:980px;margin:22px auto 50px;text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:720px){
+      .qtitle{font-size:14px}
+      .controls input{width:200px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>100 JavaScript Interview Q&amp;A</h1>
+    <div class="subtitle">Concise technical documentation — searchable, collapsible, gradient theme</div>
+
+    <div class="controls" style="margin-top:18px">
+      <input id="searchInput" placeholder="Search question or keyword..." />
+      <button id="expandAll">Expand All</button>
+      <button id="collapseAll">Collapse All</button>
+    </div>
+    <div class="meta">Created by Er.AayanshVerma [AKTU] — 2025</div>
+  </header>
+
+  <main id="qaContainer">
+    <!-- Q1 - Q100 (all questions inserted below) -->
+    
+    <details class="qa"><summary><div class="qnum">1</div><div class="qtitle">What is JavaScript?</div></summary>
+      <div class="ans">A high-level, dynamic, prototype-based scripting language primarily used for web front-end (and also back-end with Node.js).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">2</div><div class="qtitle">Difference between var, let, and const?</div></summary>
+      <div class="ans"><code>var</code> is function-scoped and hoisted; <code>let</code>/<code>const</code> are block-scoped; <code>const</code> cannot be reassigned (but object contents can change).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">3</div><div class="qtitle">What is hoisting?</div></summary>
+      <div class="ans">JavaScript moves declarations (not initializations) to the top of their scope at runtime — functions and <code>var</code> get hoisted; <code>let</code>/<code>const</code> are hoisted but in the Temporal Dead Zone.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">4</div><div class="qtitle">What is the Temporal Dead Zone (TDZ)?</div></summary>
+      <div class="ans">Period between entering scope and variable declaration for <code>let</code>/<code>const</code> where accessing the variable throws <code>ReferenceError</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">5</div><div class="qtitle">What are closures?</div></summary>
+      <div class="ans">Functions that remember the environment (variables) where they were created, enabling private state and function factories.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">6</div><div class="qtitle">What is prototypal inheritance?</div></summary>
+      <div class="ans">Objects inherit properties/methods from other objects via a prototype chain (each object has an internal [[Prototype]]).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">7</div><div class="qtitle">Difference between prototype and _proto_?</div></summary>
+      <div class="ans"><code>prototype</code> is an object on functions used when creating instances; <code>_proto_</code> (or [[Prototype]]) is the actual prototype link on object instances.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">8</div><div class="qtitle">What is this in JS?</div></summary>
+      <div class="ans"><code>this</code> refers to the execution context: in methods it's the object before the dot; alone/global it’s <code>undefined</code> (strict) or global object (non-strict); in arrow functions <code>this</code> is lexically bound.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">9</div><div class="qtitle">What are arrow functions?</div></summary>
+      <div class="ans">Shorter function syntax that uses lexical <code>this</code> binding and cannot be used as constructors or have their own <code>arguments</code> binding.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">10</div><div class="qtitle">What is event bubbling and capturing?</div></summary>
+      <div class="ans">Bubbling: event propagates from target up to ancestors. Capturing: event travels from root down to the target. You can pick the phase using <code>addEventListener</code> options.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">11</div><div class="qtitle">What is the event loop?</div></summary>
+      <div class="ans">Mechanism that handles async callbacks: call stack → microtask queue (Promises) → macrotask queue (setTimeout, I/O). It processes the call stack and tasks accordingly.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">12</div><div class="qtitle">Difference between microtasks and macrotasks?</div></summary>
+      <div class="ans">Microtasks (Promise callbacks, <code>queueMicrotask</code>) run before the next macrotask (setTimeout, setInterval, I/O) — giving Promises higher priority.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">13</div><div class="qtitle">How do Promises work?</div></summary>
+      <div class="ans">Objects representing eventual completion/failure of async ops. They have <code>.then</code>, <code>.catch</code>, <code>.finally</code>. States: <code>pending</code> → <code>fulfilled</code>/<code>rejected</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">14</div><div class="qtitle">What is async/await?</div></summary>
+      <div class="ans">Syntax sugar over Promises: <code>async</code> functions return Promises; <code>await</code> pauses execution until the Promise resolves (inside <code>async</code> only).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">15</div><div class="qtitle">Difference between == and ===?</div></summary>
+      <div class="ans"><code>==</code> does type coercion then comparison; <code>===</code> is strict equality without coercion (recommended).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">16</div><div class="qtitle">What is type coercion?</div></summary>
+      <div class="ans">Automatic conversion between types (e.g., <code>'5' + 3 → '53'</code>, <code>'' == 0 → true</code>). Can be surprising; prefer explicit conversions.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">17</div><div class="qtitle">What are modules in JS?</div></summary>
+      <div class="ans">ES modules (<code>import/export</code>) for modular code; CommonJS (<code>require/module.exports</code>) used in Node.js.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">18</div><div class="qtitle">What is a pure function?</div></summary>
+      <div class="ans">Function that returns same output for same inputs and has no side effects — useful for testing and functional programming.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">19</div><div class="qtitle">What is immutability?</div></summary>
+      <div class="ans">Data that cannot be changed after creation. Helps avoid bugs; use spread/rest or utility libraries to produce new copies.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">20</div><div class="qtitle">Explain rest and spread operators.</div></summary>
+      <div class="ans"><code>...</code> collects remaining items into array (rest) or expands items (spread) in arrays/objects.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">21</div><div class="qtitle">What is destructuring?</div></summary>
+      <div class="ans">Syntax to extract values from arrays/objects into variables: <code>const {a, b} = obj;</code> <code>const [x,y] = arr;</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">22</div><div class="qtitle">What are template literals?</div></summary>
+      <div class="ans">Backtick strings with <code>${}</code> placeholders and multiline support.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">23</div><div class="qtitle">What is null vs undefined?</div></summary>
+      <div class="ans"><code>undefined</code> = absence of value (uninitialized). <code>null</code> = deliberate assignment of "no value".</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">24</div><div class="qtitle">What is NaN? How to test for it?</div></summary>
+      <div class="ans">NaN = Not-a-Number. Use <code>Number.isNaN(value)</code> (not <code>isNaN</code>, which coerces).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">25</div><div class="qtitle">What are higher-order functions?</div></summary>
+      <div class="ans">Functions that take other functions as arguments or return functions (e.g., <code>map</code>, <code>filter</code>, <code>reduce</code>).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">26</div><div class="qtitle">What is call, apply, and bind?</div></summary>
+      <div class="ans">Methods to set <code>this</code>: <code>call(thisArg, ...args)</code>, <code>apply(thisArg, argsArray)</code>, <code>bind(thisArg)</code> returns bound function.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">27</div><div class="qtitle">What is function currying?</div></summary>
+      <div class="ans">Transforming a function with multiple args into a sequence of functions each taking a single argument.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">28</div><div class="qtitle">What is memoization?</div></summary>
+      <div class="ans">Caching results of pure function calls to avoid repeated computation.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">29</div><div class="qtitle">Explain prototype chain lookup.</div></summary>
+      <div class="ans">Property access first checks object, then its prototype, then prototype’s prototype, until <code>null</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">30</div><div class="qtitle">What is Object.create()?</div></summary>
+      <div class="ans">Creates a new object with specified prototype and optional properties — useful for prototypal inheritance.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">31</div><div class="qtitle">What are getters and setters?</div></summary>
+      <div class="ans">Special object properties with <code>get</code> and <code>set</code> functions to control property access and assignment.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">32</div><div class="qtitle">What does <code>new</code> operator do?</div></summary>
+      <div class="ans">Creates a new object, sets its prototype to function’s <code>prototype</code>, binds <code>this</code> to the new object, and returns it (unless constructor returns object).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">33</div><div class="qtitle">What is instanceof?</div></summary>
+      <div class="ans">Tests whether object exists in constructor’s prototype chain.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">34</div><div class="qtitle">Explain Object.freeze, seal and preventExtensions.</div></summary>
+      <div class="ans"><code>freeze</code> makes object immutable (properties non-writable/configurable), <code>seal</code> prevents adding/removing props but allows changing values, <code>preventExtensions</code> prevents new properties.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">35</div><div class="qtitle">What is event delegation?</div></summary>
+      <div class="ans">Attach event listener to a parent to handle events for multiple child elements, improving performance and dynamic element handling.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">36</div><div class="qtitle">What is DOM vs BOM?</div></summary>
+      <div class="ans">DOM (Document Object Model) — HTML structure. BOM (Browser Object Model) — browser-provided objects like <code>window</code>, <code>navigator</code>, <code>location</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">37</div><div class="qtitle">Explain debounce and throttle.</div></summary>
+      <div class="ans">Debounce: delay a function until no calls for delay (useful for search input). Throttle: limit function calls to once per interval (useful for scroll).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">38</div><div class="qtitle">What is Promise.all vs Promise.race?</div></summary>
+      <div class="ans"><code>Promise.all</code> waits for all Promises to fulfill (rejects if any reject). <code>Promise.race</code> settles as soon as any Promise settles (fulfill/reject).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">39</div><div class="qtitle">What is Promise.allSettled?</div></summary>
+      <div class="ans">Returns results for all Promises after they settle (regardless of fulfill/reject).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">40</div><div class="qtitle">What is Promise.any?</div></summary>
+      <div class="ans">Resolves when the first Promise fulfills; rejects only if all Promises reject.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">41</div><div class="qtitle">How does garbage collection work?</div></summary>
+      <div class="ans">Engine tracks reachable objects (roots like global and current stack). Unreachable objects are collected. Algorithms include mark-and-sweep.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">42</div><div class="qtitle">What are memory leaks in JS?</div></summary>
+      <div class="ans">Unintended retention of references preventing GC — common causes: global variables, forgotten timers, closures holding large objects, DOM references after removal.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">43</div><div class="qtitle">What is typeof operator?</div></summary>
+      <div class="ans">Returns a string indicating type: <code>'string'</code>, <code>'number'</code>, <code>'object'</code>, <code>'function'</code>, <code>'undefined'</code>, <code>'boolean'</code>, <code>'symbol'</code>, <code>'bigint'</code>. Note <code>typeof null</code> is <code>'object'</code> (quirk).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">44</div><div class="qtitle">What is Symbol?</div></summary>
+      <div class="ans">Primitive for unique identifiers, useful as object keys where collision must be avoided.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">45</div><div class="qtitle">What is BigInt?</div></summary>
+      <div class="ans">Numeric type for integers beyond <code>Number.MAX_SAFE_INTEGER</code>. Use <code>123n</code> or <code>BigInt()</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">46</div><div class="qtitle">What are iterators and generators?</div></summary>
+      <div class="ans">Iterator: object with <code>next()</code> producing <code>{value, done}</code>. Generator: <code>function*</code> that <code>yield</code>s values and returns an iterator.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">47</div><div class="qtitle">What is for...in vs for...of?</div></summary>
+      <div class="ans"><code>for...in</code> iterates enumerable property names (keys). <code>for...of</code> iterates iterable values (arrays, strings, Map values).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">48</div><div class="qtitle">What is a Map and Set?</div></summary>
+      <div class="ans">Map stores key-value pairs with any key types and preserves insertion order. Set stores unique values.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">49</div><div class="qtitle">What is WeakMap and WeakSet?</div></summary>
+      <div class="ans">Collections with weak references to keys (WeakMap) or values (WeakSet) allowing GC if there are no other references.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">50</div><div class="qtitle">Explain Object.assign() vs spread for objects.</div></summary>
+      <div class="ans">Both copy enumerable own properties. Spread produces shallow copy and is more concise; <code>Object.assign</code> can mutate target.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">51</div><div class="qtitle">What is JSON and how to parse/stringify?</div></summary>
+      <div class="ans">JSON is a data interchange format. Use <code>JSON.parse()</code> to parse and <code>JSON.stringify()</code> to serialize.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">52</div><div class="qtitle">What are template strings security concerns?</div></summary>
+      <div class="ans>Templating with untrusted input can cause injection; escape user input before inserting into HTML.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">53</div><div class="qtitle">How to handle errors?</div></summary>
+      <div class="ans">Use <code>try/catch/finally</code> for sync code; handle Promise rejections with <code>.catch</code> or <code>try/catch</code> inside <code>async</code> functions.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">54</div><div class="qtitle">What is unhandledrejection?</div></summary>
+      <div class="ans">Browser event fired when a Promise is rejected and no handler is provided.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">55</div><div class="qtitle">What is CORS?</div></summary>
+      <div class="ans">Cross-Origin Resource Sharing — browser security that restricts requests to different origins unless server sets appropriate headers.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">56</div><div class="qtitle">Difference between synchronous and asynchronous code?</div></summary>
+      <div class="ans">Sync runs line-by-line blocking; async schedules tasks to run later and frees the main thread.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">57</div><div class="qtitle">What is XSS and how to prevent it?</div></summary>
+      <div class="ans">Cross-site scripting — injecting malicious scripts. Prevent with output escaping, Content Security Policy (CSP), and sanitizing inputs.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">58</div><div class="qtitle">What is event loop starvation?</div></summary>
+      <div class="ans">Long-running sync tasks block the event loop preventing async callbacks from running — break heavy tasks or use workers.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">59</div><div class="qtitle">What are Web Workers?</div></summary>
+      <div class="ans">Background threads for heavy computations that communicate via messages — avoid blocking main thread.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">60</div><div class="qtitle">Explain document.ready vs window.onload.</div></summary>
+      <div class="ans"><code>DOMContentLoaded</code> triggers when DOM built; <code>window.onload</code> waits for all resources (images, styles) to load.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">61</div><div class="qtitle">What is fetch API?</div></summary>
+      <div class="ans">Modern Promise-based network API replacing XHR for HTTP requests; returns <code>Response</code> objects.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">62</div><div class="qtitle">How to cancel a fetch request?</div></summary>
+      <div class="ans">Use <code>AbortController</code> and pass <code>signal</code> to <code>fetch</code>, call <code>abort()</code> to cancel.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">63</div><div class="qtitle">What is thunk?</div></summary>
+      <div class="ans">Function that wraps an expression to delay its evaluation — used in lazy evaluation and middleware patterns (e.g., Redux thunk).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">64</div><div class="qtitle">What is polyfill vs transpiler?</div></summary>
+      <div class="ans">Polyfill adds missing APIs at runtime; transpiler (like Babel) compiles newer syntax into older JS during build time.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">65</div><div class="qtitle">What is strict mode?</div></summary>
+      <div class="ans"><code>'use strict'</code> enables stricter parsing and error handling (disallows silent errors, prevents some unsafe features).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">66</div><div class="qtitle">How to deep clone an object?</div></summary>
+      <div class="ans">Options: <code>structuredClone</code> (modern), <code>JSON.parse(JSON.stringify(obj))</code> (limitations), manual recursion or libraries (lodash <code>_.cloneDeep</code>).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">67</div><div class="qtitle">What is functional programming in JS?</div></summary>
+      <div class="ans">Programming style emphasizing pure functions, immutability, and higher-order functions.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">68</div><div class="qtitle">Explain reduce method.</div></summary>
+      <div class="ans">Array method that accumulates values into a single result by applying a callback across elements.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">69</div><div class="qtitle">What's the difference between splice and slice?</div></summary>
+      <div class="ans"><code>splice</code> mutates array (add/remove), <code>slice</code> returns shallow copy subset without mutation.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">70</div><div class="qtitle">What is call stack overflow?</div></summary>
+      <div class="ans">Too-deep recursion or infinite recursion causes stack overflow error.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">71</div><div class="qtitle">What are polyglot strings/template injection attacks?</div></summary>
+      <div class="ans">When templates allow injection of unexpected code/data, prevent by sanitizing and avoiding eval-like functions.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">72</div><div class="qtitle">Why avoid using eval()?</div></summary>
+      <div class="ans">Executes arbitrary code, security risk, and slows optimization; prefer safer alternatives.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">73</div><div class="qtitle">What is tail call optimization?</div></summary>
+      <div class="ans">Optimization for recursive functions where last call can reuse stack frame (not reliably supported in mainstream JS engines).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">74</div><div class="qtitle">What is Function.prototype.toString() behaviour?</div></summary>
+      <div class="ans">Returns source code of the function (may be implementation-dependent).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">75</div><div class="qtitle">Explain modules: default export vs named export.</div></summary>
+      <div class="ans">Default export: <code>export default X</code> — imported without braces. Named export: <code>export const a</code> — imported with braces.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">76</div><div class="qtitle">What is tree shaking?</div></summary>
+      <div class="ans">Build optimization removing unused exports from bundles (ES modules support static analysis for this).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">77</div><div class="qtitle">What is transpilation?</div></summary>
+      <div class="ans">Converting modern JS (ES6+) into older syntax for compatibility using tools like Babel.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">78</div><div class="qtitle">How to optimize JS performance on the web?</div></summary>
+      <div class="ans">Minimize DOM access, debounce/throttle events, lazy load resources, minimize reflows, use <code>requestAnimationFrame</code> for animations.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">79</div><div class="qtitle">What causes layout thrashing?</div></summary>
+      <div class="ans">Reading and writing layout-related properties repeatedly (e.g., <code>offsetWidth</code>) causing repeated reflows — batch reads and writes.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">80</div><div class="qtitle">What is reflow and repaint?</div></summary>
+      <div class="ans">Repaint redraws pixels for style changes not affecting layout. Reflow (layout) recalculates positions/sizes and is costlier.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">81</div><div class="qtitle">What are service workers?</div></summary>
+      <div class="ans">Scripts running in background allowing offline caching, interception of requests, push notifications; they work separately from page.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">82</div><div class="qtitle">What is progressive web app (PWA)?</div></summary>
+      <div class="ans">Web apps using modern APIs (service workers, manifest) to give app-like experience, offline support, installability.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">83</div><div class="qtitle">Explain localStorage vs sessionStorage vs cookies.</div></summary>
+      <div class="ans"><code>localStorage</code> persists across sessions (per origin), <code>sessionStorage</code> per tab session, cookies are sent to server with requests and have size limits and expiry.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">84</div><div class="qtitle">What is debounce implementation idea?</div></summary>
+      <div class="ans">Use a timer: clear previous <code>setTimeout</code> and set a new one; only execute after idle period.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">85</div><div class="qtitle">What is Object.prototype.hasOwnProperty used for?</div></summary>
+      <div class="ans">To check if property exists directly on object (not from prototype chain).</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">86</div><div class="qtitle">How to shallow copy an array/object?</div></summary>
+      <div class="ans">Arrays: <code>arr.slice()</code>, <code>[...arr]</code>. Objects: <code>Object.assign({}, obj)</code> or <code>{...obj}</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">87</div><div class="qtitle">Explain NaN !== NaN — how to test for NaN?</div></summary>
+      <div class="ans">NaN is the only value not equal to itself. Use <code>Number.isNaN(value)</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">88</div><div class="qtitle">What is async iteration?</div></summary>
+      <div class="ans"><code>for await...of</code> loops over async iterables (e.g., streams) resolving Promises sequentially.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">89</div><div class="qtitle">What is a polyfill for Promise?</div></summary>
+      <div class="ans">A library that implements Promises API in engines that don't support it.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">90</div><div class="qtitle">How to handle large lists in DOM?</div></summary>
+      <div class="ans">Use virtualization (render only visible items), pagination, or lazy loading.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">91</div><div class="qtitle">Explain prototype pollution attack.</div></summary>
+      <div class="ans">Attack that manipulates <code>_proto_</code> or <code>constructor.prototype</code> to inject properties that affect all objects; mitigate by validating input and avoiding unsafe merges.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">92</div><div class="qtitle">How to secure front-end secrets?</div></summary>
+      <div class="ans">Don’t store secrets in front-end; move to server, use environment variables server-side, and use tokens with short expiry.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">93</div><div class="qtitle">What is event.preventDefault() vs stopPropagation()?</div></summary>
+      <div class="ans"><code>preventDefault()</code> stops default browser action (e.g., link navigation). <code>stopPropagation()</code> prevents event from bubbling/capturing further.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">94</div><div class="qtitle">What are common JS performance profilers?</div></summary>
+      <div class="ans">Browser DevTools profiler, Lighthouse, Node’s <code>--prof</code> and clinic tools.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">95</div><div class="qtitle">Explain the new Function() constructor.</div></summary>
+      <div class="ans">Creates function from string (like <code>eval</code>) — security and performance concerns; avoid.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">96</div><div class="qtitle">What is the difference between synchronous iterator and asynchronous iterator?</div></summary>
+      <div class="ans">Synchronous iterators implement <code>next()</code> returning <code>{value,done}</code>. Async iterators return Promises resolving to that object and are consumed via <code>for await...of</code>.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">97</div><div class="qtitle">How does Node.js differ from browser JS?</div></summary>
+      <div class="ans">Node runs on server with different globals (<code>global</code>), module system (CommonJS/ESM), no DOM/BOM, and uses libuv for I/O.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">98</div><div class="qtitle">What is event emitter pattern?</div></summary>
+      <div class="ans">Pub/sub mechanism where emitter emits events and listeners respond — Node’s <code>EventEmitter</code> is canonical.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">99</div><div class="qtitle">How to manage package versions and dependencies?</div></summary>
+      <div class="ans">Use <code>package.json</code>, lockfiles (<code>package-lock.json</code>/ <code>yarn.lock</code>), semantic versioning, and audit for vulnerabilities.</div>
+    </details>
+
+    <details class="qa"><summary><div class="qnum">100</div><div class="qtitle">What are common design patterns in JS?</div></summary>
+      <div class="ans">Module, Revealing Module, Singleton, Factory, Observer (pub/sub), Middleware, Decorator, Strategy.</div>
+    </details>
+
+  </main>
+
+  <footer>Created by Er.AayanshVerma [AKTU] • Technical Documentation for Frontend Interview Prep • 2025</footer>
+
+  <script>
+    // search, expand/collapse functionality
+    const expandAllBtn = document.getElementById('expandAll');
+    const collapseAllBtn = document.getElementById('collapseAll');
+    const searchInput = document.getElementById('searchInput');
+    const detailsEls = Array.from(document.querySelectorAll('details.qa'));
+
+    expandAllBtn.addEventListener('click', ()=> detailsEls.forEach(d=> d.open = true));
+    collapseAllBtn.addEventListener('click', ()=> detailsEls.forEach(d=> d.open = false));
+
+    searchInput.addEventListener('input', e=>{
+      const q = e.target.value.trim().toLowerCase();
+      detailsEls.forEach(d=>{
+        const text = (d.textContent || d.innerText).toLowerCase();
+        d.style.display = q === '' ? '' : (text.includes(q) ? '' : 'none');
+      });
+    });
+
+    // allow Enter key in search to expand matches
+    searchInput.addEventListener('keydown', (e)=>{
+      if(e.key === 'Enter'){
+        const term = e.target.value.trim().toLowerCase();
+        detailsEls.forEach(d=>{
+          const text = (d.textContent || d.innerText).toLowerCase();
+          d.open = term === '' ? false : text.includes(term);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
